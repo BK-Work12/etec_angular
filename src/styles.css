@@ -1,1 +1,125 @@
 /* You can add global styles to this file, and also import other style files */
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    direction: rtl;
+    font-family: 'IBM Plex Sans Arabic', sans-serif;
+    width: 100%;
+    /* max-width: 100; */
+  }
+
+  .charts_title h2 {
+    margin: 0;
+    font-size: 24px;
+    /* font-weight: bold; */
+    text-align: inherit;
+    font-weight: 100;
+  }
+
+  .charts_title h3 {
+    margin: 0;
+    font-size: 24px;
+    /* font-weight: bold; */
+    text-align: inherit;
+    font-weight: 100;
+  }
+
+  
+  .cards-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  
+  
+  .custom-card {
+    width: 201px;
+    border-radius: 16px;
+    background: #FFF;
+    box-shadow: 0px 4px 8px -2px rgba(16, 24, 40, 0.10),
+                0px 2px 4px -2px rgba(16, 24, 40, 0.06);
+    padding: 12px;
+    box-sizing: border-box;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  .custom-percent {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  .custom-text {
+    font-size: 14px;
+    color: #333;
+  }
+  
+
+
+  /* .switcher-container {
+    display: flex;
+    text-align: center;
+    margin: 1rem 0;
+  } */
+  
+  /* .switcher-item {
+    flex: 1;
+    cursor: pointer;
+    padding: 10px;
+    border: 1px solid #ccc;
+  }
+  
+  .switcher-item.selected {
+    font-weight: bold;
+    border-bottom: 3px solid #333;
+  } */
+  
+  /* Basic layout classes */
+  .dark-container {
+    background: #ECEEEF;
+    padding: 1rem;
+    margin-bottom: 2rem;
+  }
+  
+  .chart_horizintal_wrapper_2 {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  ._mother {
+    flex: 1;
+  }
+  
+  .vertical_box {
+    width: 100%;
+    height: 300px;
+  }
+  
+  .vertical_box_none {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    height: 240px;
+  }
+  
+  .cards-wrapper {
+    margin-top: 1rem;
+  }
+  
+  .custom-card {
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin-bottom: 8px;
+  }
+  
+  .custom-percent {
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+  
+  .custom-text {
+    font-size: 14px;
+  }
+  

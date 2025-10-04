@@ -1,0 +1,142 @@
+<div class="page_loader">
+    <!-- The title after the header -->
+    <div class="container_main_title">
+        <!-- This is the title now -->
+        <h1 class="main_page_title">مؤشرات إحصائية</h1>
+    </div>
+    <!-- this is the main body of the charts and title -->
+    <div class="chart_body">
+        <!-- <div class="charts_title_wrapper">
+        <div class="charts_title">
+          <h2>الأداء العام حسب المنطقة الإدارية</h2>
+        </div>
+      </div> -->
+
+
+
+
+
+
+        <div class="filter-container">
+            <div class="filter-group">
+                <label for="region">المنطقة الإدارية</label>
+                <select id="region">
+                    <option>منطقة الرياض</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="level">المستوى الإداري</label>
+                <select id="level">
+                    <option>إدارة التعليم بمنطقة الرياض</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="authority">السلطة</label>
+                <select id="authority">
+                    <option>حكومي</option>
+                </select>
+            </div>
+            
+            <div class="filter-group">
+                <label for="stages">المراحل</label>
+                <select id="stages">
+                    <option>جميع المراحل</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!--  -->
+
+
+
+    <div class="dark-container">
+
+        <!--  -->
+        <div class="charts_title_wrapper">
+            <div class="charts_title">
+                <h3>المؤشرات الإحصائية وفق مستويات الأداء</h3>
+            </div>
+        </div>
+        <br>
+
+        <div class="switcher-container">
+            <div class="switcher-item left-item">
+                <div class="switcher-text"> التميز</div>
+            </div>
+            <div class="switcher-item mid-item">
+                <div class="switcher-text"> التقدم</div>
+            </div>
+            <div class="switcher-item mid-item">
+                <div class="switcher-text"> الإنطلاق</div>
+            </div>
+            <div class="switcher-item right-item selected" data-state="Selected">
+                <div class="switcher-text">التهيئة </div>
+            </div>
+        </div>
+
+        <!-- <div class="charts_title_wrapper">
+            <div class="charts_title">
+                <h3>البيئة المدرسية</h3>
+            </div>
+        </div> -->
+        <div class="chart_horizintal_wrapper_2">
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">المعلمين المرخصين</div>
+                <canvas class="vertical_box_none" id="licenced_teachers"></canvas>
+            </div>
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">أعداد الطلاب والمعلمين</div>
+                <canvas class="vertical_box" id="number_of_teachers_and_students"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="chart_body">
+        <div class="charts_title_wrapper">
+            <div class="charts_title">
+                <h3>المدارس التي تحتاج إلى تطوير</h3>
+            </div>
+        </div>
+        <div class="chart_horizintal_wrapper_2">
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">إبتدائي</div>
+                <canvas class="vertical_box" id="Primary"></canvas>
+            </div>
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">متوسط</div>
+                <canvas class="vertical_box" id="Intermediate"></canvas>
+            </div>
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">ثانوي</div>
+                <canvas class="vertical_box" id="Secondary"></canvas>
+            </div>
+        </div>
+
+        <div class="charts_title_wrapper">
+            <div class="charts_title">
+                <h3>المعلمون الذين يحتاجون إلى تراخيص</h3>
+            </div>
+        </div>
+
+        <div class="chart_horizintal_wrapper_2">
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">إبتدائي</div>
+                <canvas class="vertical_box" id="Primary_"></canvas>
+            </div>
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">متوسط</div>
+                <canvas class="vertical_box" id="Intermediate_"></canvas>
+            </div>
+            <div class="_mother">
+                <div style="margin-bottom: 8px; font-size: 16px;">ثانوي</div>
+                <canvas class="vertical_box" id="Secondary_"></canvas>
+            </div>
+        </div>
+    </div>
+
+
+</div>

@@ -1,0 +1,57 @@
+/* Center the form vertically & horizontally */
+.login-form {
+  max-width: 360px;
+  margin: 5% auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: "IBM Plex Sans Arabic", sans-serif;
+}
+
+/* Form title */
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #074D31;
+}
+
+/* Labels & inputs */
+.login-form label {
+  display: block;
+  margin-bottom: 1rem;
+  color: #333;
+  font-weight: 500;
+}
+.login-form input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* Focus state */
+.login-form input:focus {
+  border-color: #176a44;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(77,62,141,0.2);
+}
+
+/* Submit button */
+.login-form button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 1.2rem;
+  background: #176a44;
+  color: #fff;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.login-form button:hover {
+  background: #074D31  ;
+}

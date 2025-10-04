@@ -1,0 +1,2026 @@
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 189.40 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 279.86 kB
+
+Application bundle generation complete. [5.295 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 192.77 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 283.23 kB
+
+Application bundle generation complete. [3.911 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 192.74 kB | 
+
+Application bundle generation complete. [1.305 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 192.74 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 283.21 kB
+
+Application bundle generation complete. [1.208 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 195.87 kB | 
+
+Application bundle generation complete. [0.696 seconds]
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 195.87 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 286.34 kB
+
+Application bundle generation complete. [0.186 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 195.87 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 286.34 kB
+
+Application bundle generation complete. [0.101 seconds]
+
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.06 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.53 kB
+
+Application bundle generation complete. [3.864 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.12 kB | 
+
+Application bundle generation complete. [1.299 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [1.223 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.12 kB | 
+
+Application bundle generation complete. [0.647 seconds]
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.152 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.305 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.13 kB | 
+
+Application bundle generation complete. [1.477 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [1.347 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.13 kB | 
+
+Application bundle generation complete. [0.498 seconds]
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [0.123 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [0.200 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.14 kB | 
+
+Application bundle generation complete. [0.609 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.14 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [0.913 seconds]
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.14 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [0.304 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.14 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [0.270 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.14 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.60 kB
+
+Application bundle generation complete. [0.224 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.28 kB | 
+
+Application bundle generation complete. [0.435 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.28 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.74 kB
+
+Application bundle generation complete. [0.889 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.28 kB | 
+
+Application bundle generation complete. [0.371 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.28 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.75 kB
+
+Application bundle generation complete. [0.226 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.28 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.75 kB
+
+Application bundle generation complete. [0.126 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.28 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.75 kB
+
+Application bundle generation complete. [1.454 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.28 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.75 kB
+
+Application bundle generation complete. [1.310 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.25 kB | 
+
+Application bundle generation complete. [0.562 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.129 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.572 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.886 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.26 kB | 
+
+Application bundle generation complete. [0.360 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.26 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.73 kB
+
+Application bundle generation complete. [0.097 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.26 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.73 kB
+
+Application bundle generation complete. [0.087 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.26 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.73 kB
+
+Application bundle generation complete. [1.145 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.26 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.73 kB
+
+Application bundle generation complete. [1.225 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.25 kB | 
+
+Application bundle generation complete. [0.486 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.108 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.059 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.579 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.25 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.918 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.24 kB | 
+
+Application bundle generation complete. [0.392 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:472:4:
+[37m      472 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.24 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.071 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.24 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.71 kB
+
+Application bundle generation complete. [0.083 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.37 kB | 
+
+Application bundle generation complete. [1.149 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.37 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.84 kB
+
+Application bundle generation complete. [1.299 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.59 kB | 
+
+Application bundle generation complete. [0.539 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.59 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.06 kB
+
+Application bundle generation complete. [0.122 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.59 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.06 kB
+
+Application bundle generation complete. [0.128 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.58 kB | 
+
+Application bundle generation complete. [0.612 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:483:4:
+[37m      483 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.58 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.05 kB
+
+Application bundle generation complete. [0.908 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:483:4:
+[37m      483 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.58 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.05 kB
+
+Application bundle generation complete. [0.336 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:483:4:
+[37m      483 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.58 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.05 kB
+
+Application bundle generation complete. [0.291 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:483:4:
+[37m      483 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.58 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.05 kB
+
+Application bundle generation complete. [0.217 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:483:4:
+[37m      483 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.30 kB | 
+
+Application bundle generation complete. [1.164 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.30 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.76 kB
+
+Application bundle generation complete. [1.171 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.12 kB | 
+
+Application bundle generation complete. [0.556 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.58 kB
+
+Application bundle generation complete. [0.100 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.58 kB
+
+Application bundle generation complete. [0.079 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.58 kB
+
+Application bundle generation complete. [0.521 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.58 kB
+
+Application bundle generation complete. [0.927 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.12 kB | 
+
+Application bundle generation complete. [0.409 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.104 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.188 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.070 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.404 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.860 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.12 kB | 
+
+Application bundle generation complete. [0.377 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:479:4:
+[37m      479 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.090 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.12 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.084 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.13 kB | 
+
+Application bundle generation complete. [0.369 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.898 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.281 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.227 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.233 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.13 kB | 
+
+Application bundle generation complete. [0.528 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.973 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.317 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.240 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [0.224 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.13 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.59 kB
+
+Application bundle generation complete. [3.894 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:480:4:
+[37m      480 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.15 kB | 
+
+Application bundle generation complete. [1.342 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:481:4:
+[37m      481 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.15 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.61 kB
+
+Application bundle generation complete. [1.210 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:481:4:
+[37m      481 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.15 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.61 kB
+
+Application bundle generation complete. [0.520 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:481:4:
+[37m      481 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.15 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.61 kB
+
+Application bundle generation complete. [0.461 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:481:4:
+[37m      481 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.15 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 287.61 kB
+
+Application bundle generation complete. [0.383 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:481:4:
+[37m      481 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.58 kB | 
+
+Application bundle generation complete. [1.225 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.85 kB | 
+
+Application bundle generation complete. [1.227 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.85 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.31 kB
+
+Application bundle generation complete. [0.493 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.85 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.31 kB
+
+Application bundle generation complete. [0.366 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.85 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.31 kB
+
+Application bundle generation complete. [0.225 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.85 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.31 kB
+
+Application bundle generation complete. [0.311 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 197.86 kB | 
+
+Application bundle generation complete. [0.910 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.86 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.33 kB
+
+Application bundle generation complete. [0.501 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.86 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.33 kB
+
+Application bundle generation complete. [0.229 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.86 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.33 kB
+
+Application bundle generation complete. [0.228 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 197.86 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 288.33 kB
+
+Application bundle generation complete. [0.396 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:509:4:
+[37m      509 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 198.04 kB | 
+
+Application bundle generation complete. [0.942 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:516:4:
+[37m      516 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 186.83 kB | 
+
+Application bundle generation complete. [1.441 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:516:4:
+[37m      516 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.83 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.30 kB
+
+Application bundle generation complete. [0.509 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:516:4:
+[37m      516 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.83 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.30 kB
+
+Application bundle generation complete. [0.359 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:516:4:
+[37m      516 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.83 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.30 kB
+
+Application bundle generation complete. [0.302 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:516:4:
+[37m      516 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.65 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.11 kB
+
+Application bundle generation complete. [3.828 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:512:4:
+[37m      512 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 186.65 kB | 
+
+Application bundle generation complete. [1.136 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:512:4:
+[37m      512 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.65 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.11 kB
+
+Application bundle generation complete. [1.147 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:512:4:
+[37m      512 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.65 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.11 kB
+
+Application bundle generation complete. [0.608 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:512:4:
+[37m      512 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.65 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.11 kB
+
+Application bundle generation complete. [0.415 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:512:4:
+[37m      512 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 186.65 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 277.11 kB
+
+Application bundle generation complete. [0.410 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:512:4:
+[37m      512 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 187.27 kB | 
+
+Application bundle generation complete. [1.401 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:544:4:
+[37m      544 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 187.90 kB | 
+
+Application bundle generation complete. [1.339 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:544:4:
+[37m      544 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 187.90 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 278.36 kB
+
+Application bundle generation complete. [0.437 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:544:4:
+[37m      544 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 187.90 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 278.36 kB
+
+Application bundle generation complete. [2.218 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:544:4:
+[37m      544 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 200.89 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 291.36 kB
+
+Application bundle generation complete. [4.110 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:585:4:
+[37m      585 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 201.20 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 265 bytes | 
+
+                    | Initial total | 291.67 kB
+
+Application bundle generation complete. [4.045 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:585:4:
+[37m      585 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names  |  Raw size
+styles.css          | styles | 244 bytes | 
+
+Application bundle generation complete. [0.012 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:585:4:
+[37m      585 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Stylesheet update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 201.20 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 244 bytes | 
+
+                    | Initial total | 291.64 kB
+
+Application bundle generation complete. [1.458 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:585:4:
+[37m      585 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 201.20 kB | 
+
+Application bundle generation complete. [1.232 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:585:4:
+[37m      585 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 201.20 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 244 bytes | 
+
+                    | Initial total | 291.64 kB
+
+Application bundle generation complete. [0.225 seconds]
+
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 201.28 kB | 
+
+Application bundle generation complete. [1.381 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:590:4:
+[37m      590 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 201.62 kB | 
+
+Application bundle generation complete. [1.518 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:590:4:
+[37m      590 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Component update sent to client(s).
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names |  Raw size
+main.js             | main  | 201.89 kB | 
+
+Application bundle generation complete. [0.615 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:590:4:
+[37m      590 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Page reload sent to client(s).
+
+Warning: This is a simple server for use in testing or debugging Angular applications
+locally. It hasn't been reviewed for security issues.
+
+Binding this server to an open connection can result in compromising your application or
+computer. Using a different host than the one passed to the "--host" flag might result in
+websocket connection issues. You might need to use "--disable-host-check" if that's the
+case.
+    
+Component HMR has been enabled.
+If you encounter application reload issues, you can manually reload the page to bypass HMR and/or disable this feature with the `--no-hmr` command line option.
+Please consider reporting any issues you encounter here: https://github.com/angular/angular-cli/issues
+
+❯ Building...
+✔ Building...
+Initial chunk files | Names         |  Raw size
+main.js             | main          | 201.89 kB | 
+polyfills.js        | polyfills     |  90.20 kB | 
+styles.css          | styles        | 244 bytes | 
+
+                    | Initial total | 292.34 kB
+
+Application bundle generation complete. [4.044 seconds]
+
+[33m▲ [43;33m[[43;30mWARNING[43;33m][0m [1mUnexpected "/"[0m [1m[35m[plugin angular-compiler][0m [css-syntax-error]
+
+    src/app/app.component.css:590:4:
+[37m      590 │    *[32m/[37m
+          ╵     [32m^[0m
+
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+  ➜  Network: http://138.68.146.230:4200/
+  ➜  Network: http://10.16.0.5:4200/
+  ➜  Network: http://10.106.0.2:4200/

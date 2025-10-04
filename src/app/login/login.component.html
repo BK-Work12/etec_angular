@@ -1,0 +1,13 @@
+<!-- src/app/login/login.component.html -->
+<div class="login-form">
+  <h2>تسجيل الدخول</h2>
+  <form (ngSubmit)="onSubmit()">
+    <label>اسم المستخدم
+      <input [(ngModel)]="username" name="username" required>
+    </label>
+    <label>كلمة المرور
+      <input type="password" [(ngModel)]="password" name="password" required>
+    </label>
+    <button type="submit">دخول</button>
+  </form>
+</div>

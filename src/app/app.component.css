@@ -1,0 +1,798 @@
+/* Basic reset */
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+  direction: rtl;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  width: 100%;
+  /* Removed fixed max-width so smaller screens don't overflow */
+}
+
+/* .bar_chart {
+  width: 300px !important;
+  height: auto !important;
+  max-width: 300px !important;
+  display: block;
+  margin: 0 auto;
+}
+
+@media (max-width: 650px) {
+  .bar_chart {
+    width: 250px !important;
+    max-width: 250px !important;
+  }
+} */
+
+
+
+
+/* Top Header */
+.second-nav-header {
+  display: flex;
+  /* height: 40px; */
+  padding: 0px var(--spacing-4xl, 32px);
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  align-self: stretch;
+}
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  align-self: stretch;
+}
+.actions {
+  width: 146px;
+  height: 32px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 6px;
+}
+/* If width 1214px triggers horizontal scroll, reduce or remove this. */
+.content {
+  width: 1214px;
+  height: 24px;
+  display: flex;
+  justify-content: initial;
+  align-items: center;
+  gap: 16px;
+}
+.divider,
+.rectangle-1 {
+  width: 100%;
+  /* max-width: 1440px; */
+  height: 1px;
+  background: #D2D6DB;
+}
+
+/* Menu Section: Desktop layout => logo & menu on same line */
+
+.logo-menu-items {
+  width: 98%;
+  /* max-width: 1440px; */
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+.menu-items {
+  width: inherit;
+  flex: 1;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  overflow-x: auto; /* horizontal scroll if narrower */
+  white-space: nowrap;
+  /* No border in desktop view, or margin left/right. */
+  border: none; 
+  margin: 0; 
+  /* padding: 8px 0; */
+  margin-right: 5px;
+}
+.header-menu-item {
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: inline-block; 
+  vertical-align: middle;
+  gap: 4px;
+  cursor: pointer;
+  position: relative;
+  background: white;
+  transition: background-color 0.3s;
+  text-align: center;
+}
+
+.header-menu-item:hover {
+  background: #e0e0e0;
+}
+
+.header-menu-item.selected {
+  background: #1B8354; /* Default selected color */
+  transition: background-color 0.3s;
+}
+
+.header-menu-item.selected:hover {
+  background: #176a44; /* Hover effect on selected */
+}
+
+.header-menu-item.selected:active {
+  background: #104631; /* Click effect on selected */
+}
+
+.header-menu-item.selected:active,
+.header-menu-item.selected:hover {
+  transition: background-color 0.1s; /* Faster transition when interacting */
+}
+
+.header-menu-item .tab-title span {
+  transition: color 0.3s;
+  color: black;
+}
+
+.header-menu-item.selected .tab-title span {
+  color: white;
+}
+
+.selection-indicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  border-radius: 9999px;
+  background: transparent;
+  transition: background-color 0.3s;
+}
+
+.header-menu-item:hover .selection-indicator {
+  background: darkgrey;
+}
+
+.header-menu-item.selected .selection-indicator {
+  background: #54C08A;
+}
+
+.etec-logo .vector {
+  width: 174px;
+  height: 26px;
+}
+
+
+/* Buttons in top nav */
+.button-1,
+.button-2,
+.button-5,
+.button-3 {
+  width: 32px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Icons and Elements (example) */
+.elements {
+  width: 14.58px;
+  height: 17.92px;
+  position: relative;
+}
+.icon {
+  width: 14.58px;
+  height: 17.92px;
+  /* background: #161616; */
+}
+
+/* Labels */
+.label span,
+.label_01_span,
+.label_02_span,
+.label_03_span {
+  font-size: 16px;
+  line-height: 24px;
+  word-wrap: break-word;
+  color: #384250;
+  font-weight: 400;
+  margin: auto;
+}
+.text span,
+.text_span {
+  font-size: 16px;
+  line-height: 50px;
+  word-wrap: break-word;
+  color: black;
+  font-weight: 500;
+}
+
+/* Container for page titles */
+.container_main_title {
+  display: flex;
+  padding: var(--Global-spacing-5xl, 40px) var(--Global-spacing-8xl, 80px);
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: var(--Global-spacing-3xl, 24px);
+  align-self: stretch;
+  background: var(--Background-background-primary-50, #F3FCF6);
+}
+.main_page_title {
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 38px;
+  letter-spacing: 0%;
+  text-align: right;
+  color: #161616;
+}
+
+/* Charts container */
+.chart_body {
+  display: flex;
+  padding: var(--Global-spacing-5xl, 40px) var(--Global-spacing-8xl, 80px);
+  flex-direction: column;
+  align-items: center;
+  gap: var(--Global-spacing-6xl, 48px);
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+.charts_title_wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: initial;
+}
+.charts_title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--Global-spacing-3xl, 24px);
+  font-weight: 100;
+}
+.charts_title h2 {
+  margin: 0;
+  font-size: 24px;
+  /* font-weight: bold; */
+  text-align: inherit;
+  font-weight: 100;
+}
+
+/* We want the two chart boxes side by side on desktop, each up to 600px wide,
+   but no forced 50% width. Just let them float side by side if there's space. */
+.chart_containers {
+  display: flex;
+  gap: var(--Global-spacing-xl, 16px);
+  justify-content: initial;
+  position: relative;
+  flex-wrap: nowrap; /* no wrap on desktop by default, they may cause horizontal scroll if small, or wrap if you prefer wrap. */
+  width: inherit;
+}
+
+/* Each chart box is at most 600px. 
+   They appear side by side if there's enough room. 
+   Otherwise they could wrap (depending on flex-wrap). */
+.chart_box {
+  /* max-width: 600px;  */
+  width: inherit;      /* Hard-coded 600px for desktop */
+  height: auto;      
+  padding: var(--Global-spacing-xl, 16px);
+  display: flex;
+  flex-direction: column;
+  justify-content: initial;
+  align-items: initial;
+  gap: var(--Global-spacing-xl, 16px);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+/* Force map/charts to shrink fluidly if container is narrower */
+.chart_box svg,
+.chart_box img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+/* map made dynamic with aziz */
+.city {
+  stroke: #000000; /* Default inner border color */
+  stroke-width: 1;
+  /* fill: none; Keep the existing colors of the map */
+  vector-effect: non-scaling-stroke; /* Prevent stroke from scaling */
+  paint-order: stroke fill; /* Ensures stroke is applied inside */
+  transition: stroke 0.3s ease, filter 0.3s ease;
+}
+
+/* Hover effect: Change border color to black */
+
+
+
+
+.vertical_box {
+  /* max-width: 600px;  */
+  width: inherit;      /* Hard-coded 600px for desktop */
+  height: auto;      
+  padding: var(--Global-spacing-xl, 16px);
+  display: block;
+  flex-direction: column;
+  justify-content: initial;
+  align-items: initial;
+  gap: var(--Global-spacing-xl, 16px);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.vertical_box_solo {
+  /* max-width: 600px;  */
+  width: inherit; 
+  height: auto;      
+  padding: var(--Global-spacing-xl, 16px);
+  display: block;
+  flex-direction: column;
+  justify-content: initial;
+  /* align-items: initial; */
+  gap: var(--Global-spacing-xl, 16px);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-direction: row;
+}
+
+/* Right column: wrapper for two stacked boxes */
+.chart_vertical_wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  /* max-width: 600px; */
+  width: 100%;
+}
+.chart_vertical_wrapper_solo {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  /* max-width: 600px; */
+  width: inherit;
+}
+
+.chart_horizintal_wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  /* max-width: 600px;
+  width: 600px; */
+  width: inherit;
+}
+
+.chart_vertical_wrapper2 {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  /* max-width: 600px; */
+  /* width: 600px; */
+  width: 100%;
+}
+
+
+
+/* Right column: each box gets equal share of wrapper’s height */
+.chart_box_horizintal {
+  flex: 1;
+  padding: var(--Global-spacing-xl, 16px);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+  text-align: center;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* Ensure SVGs and images are fluid */
+.chart_box_horizintal svg,
+.chart_box_horizintal img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+.latest_update{
+  text-align: start;
+  width: inherit;
+  margin-bottom: -31px;
+}
+
+@media (max-width: 650px) {
+  .latest_update{
+    margin-bottom: 1px;
+    font-size: 10px;
+  }
+  
+}
+/* Footer */
+.main-footer {
+  width: 100%;
+  background: #074D31;
+  color: #fff;
+  direction: rtl;
+  margin: 0 auto;
+  padding: 32px;
+  box-sizing: border-box;
+  font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* Top Footer Content */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  /* gap: 24px; */
+}
+.footer-section {
+  /* width: calc(25% - 16px); */
+  width: 280px;
+  min-width: 200px;
+  text-align: right;
+  margin-bottom: 16px;
+}
+.footer-section h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 8px 0;
+  position: relative;
+}
+.footer-section hr {
+  /* width: 60px; */
+  margin: 0 0 16px 0;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+.footer-section p {
+  margin: 0 0 16px 0;
+  line-height: 1.5;
+}
+.footer-section ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.footer-section ul li {
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.footer-section ul li:hover {
+  opacity: 0.8;
+}
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+.social-icons a {
+  color: #fff;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+.social-icons a:hover {
+  color: #cce3d4;
+}
+
+/* Bottom Footer */
+.footer-bottom {
+  margin-top: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+.footer-logos {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.main-logo {
+  height: 35px;
+  object-fit: contain;
+}
+.platform-logo {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 5px;
+  gap: 8px;
+  color: #6C737F;
+  font-size: 12px;
+  font-weight: 500;
+  border-radius: 4px;
+}
+.mini-square {
+  width: 32px;
+  height: 32px;
+  background: #9DA4AE;
+}
+.footer-info {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.upper-links {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-weight: 400;
+  font-size: 14px;
+}
+.upper-links span {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.upper-links span:hover {
+  opacity: 0.8;
+}
+.lower-text p {
+  margin: 4px 0;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+
+.chart_icon_label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* margin-right: 20px; */
+  width: 150px;
+}
+
+.chart_icon {
+  font-size: 24px;
+}
+
+.chart_label {
+  margin-top: 8px;
+  text-align: center;
+}
+
+.chart_container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Smartphone Layout: icon+label on top, chart below */
+@media (max-width: 768px) {
+  .vertical_box_solo {
+    flex-direction: column;
+  }
+  .chart_icon_label {
+    margin-right: 0;
+    margin-bottom: 10px;
+    width: 150px;
+  }
+}
+
+/* TABLET (up to 992px) */
+@media (max-width: 992px) {
+  /* Hide top header */
+  .second-nav-header {
+    display: none;
+  }
+}
+
+/* SMARTPHONE (up to 600px) */
+@media (max-width: 600px) {
+  /* 1) Put the logo on top in smartphone version: force column layout */
+    /* Move logo on top in smartphone */
+    .logo-menu-items {
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 0;
+    }
+
+
+  
+    /* Ensure scrollable buttons are fully visible */
+    .menu-items {
+      /* width: inherit; */
+      margin: 0;
+      padding: 8px 0;
+      overflow-x: auto;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch; /* Smoother iOS scrolling */
+      position: relative;
+      display: block;
+      width: -webkit-fill-available;
+
+    }
+  
+    /* Add “spacers” on both ends so the first/last button aren’t cut off */
+    .menu-items::before,
+    .menu-items::after {
+      content: '';
+      display: inline-block;
+      width: 16px; /* Adjust as needed for comfortable spacing */
+    }
+  
+    /* Optional custom scrollbar styling if desired */
+    .menu-items::-webkit-scrollbar {
+      height: 6px;
+    }
+    .menu-items::-webkit-scrollbar-thumb {
+      background: #aaa;
+      border-radius: 4px;
+    }
+    .menu-items::-webkit-scrollbar-track {
+      background: #f1f1f1;
+    }
+
+  /* 2) The map box must be on top in smartphone => second child is the map
+        so we reorder it to appear before the first. */
+  .chart_containers {
+    flex-wrap: wrap; /* they can wrap on phone */
+    flex-direction: column; /* stack vertically on phone */
+  }
+  .chart_containers .chart_box:nth-child(2) {
+    order: -1; /* map on top in phone */
+  }
+
+  /* 3) On phone, let both boxes be full width (max 100%) */
+  .chart_box {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .chart_containers {
+    flex-direction: column;
+    width: inherit;
+  }
+  
+  .chart_box,
+  .chart_vertical_wrapper,
+  .chart_horizintal_wrapper,
+  .vertical_box {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .chart_horizintal_wrapper{
+    flex-direction: column;
+  }
+  .chart_box_horizintal {
+    flex: none;
+  }
+  
+  /* Container adjustments */
+  .container_main_title {
+    padding: 20px;
+  }
+  .chart_body {
+    padding: 20px;
+  }
+
+  /* Footer columns stacked */
+  .footer-section {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .footer-bottom {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .upper-links {
+    justify-content: flex-start;
+  }
+}
+
+
+/* ---------- unique, isolated styles (hdruser-*) ---------- */
+.hdruser-flexpush { flex: 1 1 auto; }
+
+/* container */
+.hdruser-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-inline-start: auto; /* pushes to the far edge if parent is flex */
+  z-index: 1000;
+  user-select: none;
+  /* no fixed width so it adapts to name length */
+}
+
+/* green pill */
+.hdruser-pill {
+   font-family: 'IBM Plex Sans Arabic', sans-serif;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  background: #1B8354;            /* green */
+  color: #fff;
+  border: none;
+  border-radius: 28px;             /* rounded corners */
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 1px 2px rgba(0,0,0,.08) inset;
+}
+
+.hdruser-pill:focus {
+  outline: 2px solid #eaf6ee;
+  outline-offset: 2px;
+}
+
+/* name text */
+.hdruser-name {
+  white-space: nowrap;
+  max-width: 22ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* caret (down arrow) */
+.hdruser-caret {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-inline-start: 6px solid transparent;
+  border-inline-end: 6px solid transparent;
+  border-top: 6px solid #fff;      /* down arrow */
+  margin-inline-start: 2px;
+}
+
+/* dropdown panel */
+.hdruser-menu {
+   font-family: 'IBM Plex Sans Arabic', sans-serif;
+  position: absolute;
+  top: calc(100% + 8px);
+  inset-inline-end: 0;             /* aligns to pill in RTL/LTR */
+  list-style: none;
+  margin: 0;
+  padding: 8px;
+  min-width: 180px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0,0,0,.12), 0 2px 6px rgba(0,0,0,.08);
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+/* menu item */
+.hdruser-menuitem {
+  width: 100%;
+  text-align: start;
+  padding: 12px 14px;
+  background: transparent;
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #222;
+  cursor: pointer;
+   font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+.hdruser-menuitem:hover,
+.hdruser-menuitem:focus {
+  background: #f3f4f6;
+  outline: none;
+   font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* small screens */
+@media (max-width: 480px) {
+  .hdruser-name { max-width: 14ch; }
+  .hdruser-pill { padding: 10px 12px; }
+}
