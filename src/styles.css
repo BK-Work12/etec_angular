@@ -123,3 +123,13 @@ html, body {
     font-size: 14px;
   }
   
+html, body, *, *::before, *::after,
+div, span, p, a, h1, h2, h3, h4, h5, h6,
+ul, ol, li, dl, dt, dd,
+table, thead, tbody, tfoot, tr, th, td, caption,
+form, label, fieldset, legend, input, textarea, select, button, optgroup, option,
+section, article, nav, aside, header, footer, main, figure, figcaption,
+pre, code, blockquote, q, hr, img, video, audio, canvas, svg,
+small, sub, sup, em, strong, b, i, u, mark, s, ins, del, kbd, samp, var {
+  font-family: 'IBM Plex Sans Arabic', sans-serif !important;
+}
