@@ -1,0 +1,59 @@
+/* Minimal CSS for evaluation-operations - things that can't be done with Tailwind */
+
+/* SVG Map hover effects */
+.city {
+  stroke: #000000;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  paint-order: stroke fill;
+  transition: stroke 0.3s ease, filter 0.3s ease;
+}
+
+path:hover {
+  stroke-width: 2;
+  stroke: rgb(0, 0, 0);
+  filter: drop-shadow(0px 5px 12px rgba(0, 0, 0, 0.686));
+  z-index: 10;
+}
+
+path:not(:hover) {
+  filter: none;
+  z-index: auto;
+}
+
+path.selected {
+  filter: brightness(0.8);
+}
+
+/* Chart canvas sizing */
+.chartTop, .chartBottom {
+  height: auto !important;
+  max-width: 250px !important;
+  width: auto !important;
+  max-height: 250px !important;
+}
+
+@media (max-width: 650px) {
+  .chartTop, .chartBottom {
+    max-height: none;
+    height: auto !important;
+    width: 200px !important;
+    max-width: none;
+  }
+}
+
+/* Inline table styles (kept as per original) */
+.schools_table_box { background: #fff; border: 1px solid #e6e6e6; border-radius: 10px; overflow: hidden; }
+.table_header_bar { display: flex; align-items: center; justify-content: space-between; background: #1B8354; color: #fff; padding: 14px 16px; }
+.table_header_bar h3 { margin: 0; font-size: 18px; }
+.search_box { display: flex; gap: 8px; align-items: center; }
+.search_box input { border: 0; border-radius: 6px; padding: 10px 12px; min-width: 220px; outline: none; }
+.search_btn { background: #0f5d3a; color: #fff; border: 0; border-radius: 6px; padding: 10px 16px; cursor: pointer; }
+.table_wrapper { overflow: auto; }
+.schools_table { width: 100%; border-collapse: collapse; }
+.schools_table thead th { background: #f6f7f8; font-weight: 600; padding: 12px; border-bottom: 1px solid #e6e6e6; text-align: right; white-space: nowrap; }
+.schools_table tbody td { padding: 12px; border-bottom: 1px solid #f0f0f0; white-space: nowrap; }
+.schools_table tbody tr:nth-child(even) { background: #fcfcfd; }
+.table_footer { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; }
+.download_btn { background: #1B8354; color: #fff; border: 0; border-radius: 8px; padding: 10px 16px; cursor: pointer; }
+.pager { color: #666; }

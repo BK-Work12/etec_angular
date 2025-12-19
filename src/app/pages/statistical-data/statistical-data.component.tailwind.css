@@ -1,0 +1,40 @@
+/* Common minimal CSS patterns for chart components - only essential styles */
+
+/* Switcher item hover and selected states */
+.switcher-item:hover {
+  background-color: #e0f2e9;
+}
+
+.switcher-item.selected,
+.switcher-item[data-state="Selected"] {
+  background-color: #1B8354;
+  color: white;
+}
+
+/* SVG city hover effects */
+.city:hover {
+  stroke: #000000;
+  stroke-width: 2;
+  filter: brightness(0.95);
+  z-index: 10;
+}
+
+/* Canvas chart sizing */
+canvas.distributionChart,
+canvas.vertical_box,
+canvas.vertical_box_none {
+  width: 100%;
+  height: auto;
+}
+
+/* Bar fills with specific colors */
+.bar.green .bar-fill { background: #00b050; }
+.bar.blue .bar-fill { background: #4269b8; }
+.bar.orange .bar-fill { background: #f49f51; }
+.bar.red .bar-fill { background: #c00000; }
+
+/* Level colors that can't be done with Tailwind dynamic classes */
+.level-green { color: #00b050; }
+.level-blue { color: #4269b8; }
+.level-orange { color: #f49f51; }
+.level-red { color: #c00000; }

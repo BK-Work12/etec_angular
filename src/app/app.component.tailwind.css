@@ -1,0 +1,122 @@
+/* Minimal CSS - only for features that cannot be achieved with Tailwind */
+
+/* City SVG hover effects */
+.city {
+  stroke: #000000;
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+  paint-order: stroke fill;
+  transition: stroke 0.3s ease, filter 0.3s ease;
+  cursor: pointer;
+}
+
+.city:hover {
+  stroke-width: 2;
+  stroke: rgb(0, 0, 0);
+  filter: drop-shadow(0px 5px 12px rgba(0, 0, 0, 0.686));
+  z-index: 10;
+}
+
+path:not(:hover) {
+  filter: none;
+  z-index: auto;
+}
+
+path.selected {
+  filter: brightness(0.8);
+}
+
+/* Header menu item hover/selected states */
+.header-menu-item {
+  transition: background-color 0.3s;
+}
+
+.header-menu-item:hover {
+  background: #e0e0e0;
+}
+
+.header-menu-item.selected {
+  background: #1B8354;
+  transition: background-color 0.3s;
+}
+
+.header-menu-item.selected:hover {
+  background: #176a44;
+}
+
+.header-menu-item.selected:active {
+  background: #104631;
+  transition: background-color 0.1s;
+}
+
+.header-menu-item .tab-title span {
+  transition: color 0.3s;
+}
+
+.header-menu-item.selected .tab-title span {
+  color: white;
+}
+
+/* Selection indicator transitions */
+.selection-indicator {
+  transition: background-color 0.3s;
+}
+
+.header-menu-item:hover .selection-indicator {
+  background: darkgrey;
+}
+
+.header-menu-item.selected .selection-indicator {
+  background: #54C08A;
+}
+
+/* User menu button focus states */
+.hdruser-pill:focus {
+  outline: 2px solid #eaf6ee;
+  outline-offset: 2px;
+}
+
+.hdruser-menuitem:hover,
+.hdruser-menuitem:focus {
+  background: #f3f4f6;
+  outline: none;
+}
+
+/* Responsive breakpoints */
+@media (max-width: 992px) {
+  .second-nav-header {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .menu-items::before,
+  .menu-items::after {
+    content: '';
+    display: inline-block;
+    width: 16px;
+  }
+
+  .menu-items::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .menu-items::-webkit-scrollbar-thumb {
+    background: #aaa;
+    border-radius: 4px;
+  }
+
+  .menu-items::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+
+  .chart_containers .chart_box:nth-child(2) {
+    order: -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .hdruser-name {
+    max-width: 14ch;
+  }
+}

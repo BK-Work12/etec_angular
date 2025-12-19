@@ -1,0 +1,18 @@
+/* Minimal CSS for school-evaluation-results component */
+
+/* Result card hover effects */
+.result-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Level colors */
+.level-green { color: #00b050; }
+.level-blue { color: #4269b8; }
+.level-orange { color: #f49f51; }
+.level-red { color: #c00000; }
+
+/* Canvas sizing */
+canvas {
+  width: 100%;
+  height: auto;
+}

@@ -1,0 +1,13 @@
+/* Minimal CSS for login component - only essential styles that can't be done with Tailwind */
+
+/* Focus state with shadow effect */
+.login-input:focus {
+  border-color: #176a44;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(77, 62, 141, 0.2);
+}
+
+/* Hover state for button */
+.login-button:hover {
+  background: #074D31;
+}

@@ -1,0 +1,138 @@
+/* Minimal CSS for school-evaluations-results component */
+
+/* Table row hover effects */
+table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+/* Result card hover effects */
+.result-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Level colors */
+.level-green { color: #00b050; }
+.level-blue { color: #4269b8; }
+.level-orange { color: #f49f51; }
+.level-red { color: #c00000; }
+
+/* Status badges */
+.badge-success {
+  background-color: #00b050;
+  color: white;
+}
+
+.badge-warning {
+  background-color: #f49f51;
+  color: white;
+}
+
+.badge-danger {
+  background-color: #c00000;
+  color: white;
+}
+
+/* Canvas sizing - Chart containers */
+canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#chartTop,
+.chartTop,
+[id="chartTop"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 200px !important;
+  max-height: 200px !important;
+  box-sizing: border-box !important;
+}
+
+#chartBottom,
+.chartBottom,
+[id="chartBottom"] {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 200px !important;
+  max-height: 200px !important;
+  box-sizing: border-box !important;
+}
+
+.donut_canvas {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 250px !important;
+  max-height: 250px !important;
+}
+
+.domains-bars,
+#domains-bars {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 250px !important;
+  max-height: 250px !important;
+}
+
+/* Gauges sizing: keep compact and constrained */
+.gauge_canvas {
+  display: block !important;
+  width: 100% !important;
+  max-width: 220px !important;
+  height: auto !important;
+}
+
+.gauge_label {
+  text-align: center;
+}
+
+/* Chart container overflow handling */
+.chart-container,
+[class*="chart"] {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* SVG map sizing */
+#sizer,
+[id="sizer"] {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+  position: relative; /* enable absolute label positioning */
+}
+
+#sizer svg,
+svg[viewBox] {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+/* Region percentage/name labels rendered over the map */
+.region-label-wrapper {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.1;
+  pointer-events: none;
+  color: #222;
+  white-space: nowrap;
+}
+
+.region-label-wrapper .region-name {
+  display: block;
+  font-weight: 600;
+}
+
+.region-label-wrapper .region-percentage {
+  display: block;
+  color: #1B8354;
+}

@@ -17,9 +17,9 @@
 
   <!-- Secondary Header: logo-menu-items with reversed order -->
   <!-- Secondary Header: logo-menu-items with reversed order -->
-  <div class="logo-menu-items">
+  <div class="flex items-center w-[98%] px-8 box-border mx-auto max-[600px]:flex-col max-[600px]:items-start max-[600px]:p-0">
     <!-- LOGO first -->
-    <div class="etec-logo">
+    <div class="w-[174px] h-[26px]">
       <div class="vector"><svg width="174" height="26" viewBox="0 0 174 26" fill="none"
           xmlns="http://www.w3.org/2000/svg">
           <path
@@ -227,7 +227,7 @@
 
     </div>
     <!-- MENU ITEMS second -->
-    <div class="menu-items">
+    <div class="flex-1 flex items-center overflow-x-auto whitespace-nowrap border-0 mx-0 mr-[5px] max-[600px]:m-0 max-[600px]:py-2 max-[600px]:block max-[600px]:w-[-webkit-fill-available] menu-items">
       <!-- <div class="header-menu-item" (click)="selectMenu('عمليات التقويم الذاتي')"
         [routerLink]="['/self-evaluating-process']" [ngClass]="{'selected': selectedMenu === 'عمليات التقويم الذاتي'}"
         style="width: 165px; height: 64px;">
@@ -280,54 +280,54 @@
         <div class="selection-indicator"></div>
       </div> -->
 
-      <div class="header-menu-item" (click)="selectMenu('عمليات التقويم')" [routerLink]="['/evaluation-operations']"
+      <div class="py-2 px-4 rounded inline-block align-middle gap-1 cursor-pointer relative bg-white text-center header-menu-item" (click)="selectMenu('عمليات التقويم')" [routerLink]="['/evaluation-operations']"
         [ngClass]="{'selected': selectedMenu === 'عمليات التقويم'}" style="width: 160px; height: 64px;">
         <div class="tab-title">
           <div class="text">
-            <span class="text_span">عمليات التقويم</span>
+            <span class="text-base leading-[50px] text-black font-medium text_span">عمليات التقويم</span>
           </div>
         </div>
-        <div class="selection-indicator"></div>
+        <div class="absolute bottom-0 left-0 w-full h-[6px] rounded-full bg-transparent selection-indicator"></div>
       </div>
 
-    <div class="header-menu-item" (click)="selectMenu('نتائج التقويم المدرسي')"
+    <div class="py-2 px-4 rounded inline-block align-middle gap-1 cursor-pointer relative bg-white text-center header-menu-item" (click)="selectMenu('نتائج التقويم المدرسي')"
         [routerLink]="['/school-evaluations-results']" [ngClass]="{'selected': selectedMenu === 'نتائج التقويم المدرسي'}"
         style="width: 164px; height: 64px;">
         <div class="tab-title">
           <div class="text">
-            <span class="text_span">نتائج التقويم المدرسي</span>
+            <span class="text-base leading-[50px] text-black font-medium text_span">نتائج التقويم المدرسي</span>
           </div>
         </div>
-        <div class="selection-indicator"></div>
+        <div class="absolute bottom-0 left-0 w-full h-[6px] rounded-full bg-transparent selection-indicator"></div>
     </div>
 
-    <div class="header-menu-item" 
-     (click)="selectMenu('التوزيعات')" 
-     [routerLink]="['/distributions']" 
-     [ngClass]="{'selected': selectedMenu === 'التوزيعات'}" 
+    <div class="py-2 px-4 rounded inline-block align-middle gap-1 cursor-pointer relative bg-white text-center header-menu-item"
+     (click)="selectMenu('التوزيعات')"
+     [routerLink]="['/distributions']"
+     [ngClass]="{'selected': selectedMenu === 'التوزيعات'}"
      style="width: 140px; height: 64px;">
   <div class="tab-title">
     <div class="text">
-      <span class="text_span">التحليلات الإحصائية</span>
+      <span class="text-base leading-[50px] text-black font-medium text_span">التحليلات الإحصائية</span>
     </div>
   </div>
-  <div class="selection-indicator"></div>
+  <div class="absolute bottom-0 left-0 w-full h-[6px] rounded-full bg-transparent selection-indicator"></div>
 </div>
 
 
     </div>
-<div class="hdruser-wrapper" dir="rtl" *ngIf="showUserPill">
-  <button class="hdruser-pill" type="button"
+<div class="relative flex items-center ml-auto z-[1000] select-none max-[480px]:p-[10px_12px] hdruser-wrapper" dir="rtl" *ngIf="showUserPill">
+  <button class="inline-flex items-center gap-2 py-[10px] px-[14px] bg-[#1B8354] text-white border-0 rounded-[28px] text-sm leading-none cursor-pointer shadow-[0_1px_0_rgba(0,0,0,.04),0_1px_2px_rgba(0,0,0,.08)_inset] hdruser-pill" type="button"
           aria-haspopup="menu"
           [attr.aria-expanded]="userMenuOpen ? 'true' : 'false'"
           (click)="userMenuOpen = !userMenuOpen">
-    <span class="hdruser-name">{{ userDisplayName }}</span>
-    <span class="hdruser-caret" aria-hidden="true"></span>
+    <span class="whitespace-nowrap max-w-[22ch] max-[480px]:max-w-[14ch] overflow-hidden text-ellipsis hdruser-name">{{ userDisplayName }}</span>
+    <span class="inline-block w-0 h-0 border-l-[6px] border-l-transparent border-r-[6px] border-r-transparent border-t-[6px] border-t-white ml-[2px] hdruser-caret" aria-hidden="true"></span>
   </button>
 
-  <ul class="hdruser-menu" role="menu" *ngIf="userMenuOpen">
+  <ul class="absolute top-[calc(100%+8px)] right-0 list-none m-0 p-2 min-w-[180px] bg-white rounded-xl shadow-[0_12px_24px_rgba(0,0,0,.12),0_2px_6px_rgba(0,0,0,.08)] border border-[rgba(0,0,0,.06)] hdruser-menu" role="menu" *ngIf="userMenuOpen">
     <li role="menuitem">
-      <button type="button" class="hdruser-menuitem" (click)="onLogoutClick()">
+      <button type="button" class="w-full text-start p-[12px_14px] bg-transparent border-0 rounded-[10px] text-[15px] text-[#222] cursor-pointer hdruser-menuitem" (click)="onLogoutClick()">
         تسجيل الخروج
       </button>
     </li>
@@ -335,15 +335,15 @@
 </div>
 
 
-  
+
   </div>
 
   <router-outlet></router-outlet>
 
-  <div class="chart_body">
-    <p class="latest_update">تاريخ آخر تحديث: 04/12/2020 - 4:13 م بتوقيت السعودية</p>
+  <div class="flex py-10 px-20 flex-col items-center gap-12 relative w-full box-border max-[650px]:p-5">
+    <p class="text-start w-full -mb-[31px] max-[650px]:mb-[1px] max-[650px]:text-[10px] latest_update">تاريخ آخر تحديث: 04/12/2020 - 4:13 م بتوقيت السعودية</p>
   </div>
-  <div class="main-footer">
+  <div class="w-full bg-[#074D31] text-white text-right my-0 mx-auto p-8 box-border" style="font-family: 'IBM Plex Sans Arabic', sans-serif;">
     <!-- <div class="footer-content">
 
       <div class="footer-section">
@@ -475,22 +475,22 @@
 
     </div> -->
 
-    <div class="footer-bottom">
-      <div class="footer-info">
-        <div class="upper-links">
-          <span>خريطة الموقع</span>
-          <span>RSS</span>
-          <span>تطبيق الجوال</span>
+    <div class="mt-8 flex flex-wrap justify-between items-center gap-4 max-[600px]:flex-col max-[600px]:gap-4">
+      <div class="text-right flex flex-col gap-2">
+        <div class="flex gap-4 flex-wrap font-normal text-sm max-[600px]:justify-start">
+          <span class="cursor-pointer transition-opacity duration-200 hover:opacity-80">خريطة الموقع</span>
+          <span class="cursor-pointer transition-opacity duration-200 hover:opacity-80">RSS</span>
+          <span class="cursor-pointer transition-opacity duration-200 hover:opacity-80">تطبيق الجوال</span>
         </div>
         <div class="lower-text">
-          <p>جميع الحقوق محفوظة للجنة الحكومة الرقمية © 2024</p>
+          <p class="my-1 text-sm leading-5 font-normal">جميع الحقوق محفوظة للجنة الحكومة الرقمية © 2024</p>
           <!-- <p>تم تطويره بواسطة عبدالعزيز الجميعه</p> -->
-          <p>تاريخ التعديل: 17/04/2025</p>
+          <p class="my-1 text-sm leading-5 font-normal">تاريخ التعديل: 17/04/2025</p>
         </div>
       </div>
 
-      
-      <div class="footer-logos">
+
+      <div class="flex items-center gap-4">
 
         <svg width="275" height="104" viewBox="0 0 275 104" fill="none" xmlns="http://www.w3.org/2000/svg">
           <g clip-path="url(#clip0_2491_25491)">

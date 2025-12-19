@@ -1,0 +1,23 @@
+/* Minimal CSS for domains-standards-indicators component */
+
+/* Switcher item hover and selected states */
+.switcher-item:hover {
+  background-color: #e0f2e9;
+}
+
+.switcher-item.selected {
+  background-color: #1B8354;
+  color: white;
+}
+
+/* Canvas chart sizing */
+canvas {
+  width: 100%;
+  height: auto;
+}
+
+/* Level colors */
+.level-green { color: #00b050; }
+.level-blue { color: #4269b8; }
+.level-orange { color: #f49f51; }
+.level-red { color: #c00000; }

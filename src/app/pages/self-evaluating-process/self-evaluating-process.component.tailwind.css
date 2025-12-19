@@ -1,0 +1,17 @@
+/* Minimal CSS for self-evaluating-process component */
+
+/* Process step hover effects */
+.process-step:hover {
+  background-color: #f0f0f0;
+}
+
+/* Status colors */
+.status-completed { color: #00b050; }
+.status-pending { color: #f49f51; }
+.status-error { color: #c00000; }
+
+/* Canvas sizing */
+canvas {
+  width: 100%;
+  height: auto;
+}
